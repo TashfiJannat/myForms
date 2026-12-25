@@ -1,7 +1,3 @@
-**My Forms**
-
-A collection of GUI-based applications developed while exploring Java and Python.
-
 **Student Registration Form (Java)**
 
 A simple student registration application Form built using Java.This project focuses on GUI development,object-oriented programming,event handling, and file handling.
